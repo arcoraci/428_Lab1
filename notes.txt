@@ -1,1 +1,6 @@
 Shared notes for Lab 1
+Activity 3 - Core Git Workflow
+This section was added to practice the Git commit workflow.
+
+
+Activity 3 - change for second commit, also made corrections to firs line.
